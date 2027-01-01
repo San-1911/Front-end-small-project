@@ -1,3 +1,4 @@
+
 function About() {
   return (
     <div className="max-w-[90%] lg:max-w-5xl mx-auto my-10 font-roboto ">
@@ -5,7 +6,7 @@ function About() {
         <div className="rounded-2xl ">
           <img
             className="rounded-2xl w-full h-full border border-gray-300"
-            src="./public/about.jpg"
+            src="/about.jpg"
             alt="about"
           />
         </div>
