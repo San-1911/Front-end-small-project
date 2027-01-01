@@ -21,7 +21,7 @@ function Home() {
   return (
     <>
       <div className="font-Roboto">
-        <div className="bg-[url('./cover.jpg')] bg-no-repeat bg-cover bg-center flex items-center h-screen px-2 lg:px-10 ">
+        <div className="bg-[url('/cover.jpg')] bg-no-repeat bg-cover bg-center flex items-center h-screen px-2 lg:px-10 ">
           <div className="text-sm mb-100 lg:mb-20">
             <h2 className="text-x1 font-bold">New Collection</h2>
             <h1 className="text-4xl lg:text-7xl font-bold mb-2">
