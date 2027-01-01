@@ -5,7 +5,7 @@ function About() {
         <div className="rounded-2xl ">
           <img
             className="rounded-2xl w-full h-full border border-gray-300"
-            src="/public/about.jpg"
+            src="./public/about.jpg"
             alt="about"
           />
         </div>
