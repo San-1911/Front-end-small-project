@@ -149,24 +149,28 @@ function Header() {
           <NavLink
             to="/"
             className="hover:bg-gray-500 p-2 rounded-lg transition-all m-2"
+            onClick={() => setopen(false)}
           >
             +Home
           </NavLink>
           <NavLink
             to="/products"
             className="hover:bg-gray-500 p-2 rounded-lg transition-all m-2"
+            onClick={() => setopen(false)}
           >
             +Product
           </NavLink>
           <NavLink
             to="/contact"
             className="hover:bg-gray-500 p-2 rounded-lg transition-all m-2"
+            onClick={() => setopen(false)}
           >
             +Contact
           </NavLink>
           <NavLink
             to="/about"
             className="hover:bg-gray-500 p-2 rounded-lg transition-all m-2"
+            onClick={() => setopen(false)}
           >
             +About
           </NavLink>
